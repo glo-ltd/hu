@@ -337,11 +337,11 @@
         </p>
         <div class="form-field">
           <label class="form-label" for="wl-name-vi">Họ và tên</label>
-          <input class="form-input" type="text" id="wl-name-vi" name="name" maxlength="100" required>
+          <input class="form-input" type="text" id="wl-name-vi" name="name" autocomplete="name" maxlength="100" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="wl-contact-vi">Số Zalo hoặc email</label>
-          <input class="form-input" type="text" id="wl-contact-vi" name="contact" maxlength="100" required>
+          <input class="form-input" type="text" id="wl-contact-vi" name="contact" autocomplete="tel" maxlength="100" required>
         </div>
         <div class="form-field" style="flex-direction: row; align-items: flex-start; gap: 10px;">
           <input type="checkbox" id="wl-consent-vi" name="consentNotify" required style="margin-top: 4px;">
@@ -364,11 +364,11 @@
         </p>
         <div class="form-field">
           <label class="form-label" for="reg-name-vi">Họ và tên</label>
-          <input class="form-input" type="text" id="reg-name-vi" name="fullName" maxlength="100" required>
+          <input class="form-input" type="text" id="reg-name-vi" name="fullName" autocomplete="name" maxlength="100" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-dob-vi">Ngày sinh</label>
-          <input class="form-input" type="date" id="reg-dob-vi" name="dateOfBirth" required>
+          <input class="form-input" type="date" id="reg-dob-vi" name="dateOfBirth" autocomplete="bday" required>
         </div>
         <div class="form-field" style="flex-direction: row; align-items: flex-start; gap: 10px;">
           <input type="checkbox" id="reg-age-vi" name="ageDeclared" required style="margin-top: 4px;">
@@ -376,7 +376,7 @@
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-province-vi">Thành phố / Tỉnh</label>
-          <select class="form-input" id="reg-province-vi" name="province" required aria-describedby="reg-province-vi-hint">
+          <select class="form-input" id="reg-province-vi" name="province" autocomplete="address-level1" required aria-describedby="reg-province-vi-hint">
             <option value="" disabled selected>Chọn...</option>
             <option value="An Giang">An Giang</option>
             <option value="Bắc Ninh">Bắc Ninh</option>
@@ -418,27 +418,27 @@
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-zalo-vi">Số Zalo</label>
-          <input class="form-input" type="tel" id="reg-zalo-vi" name="zaloNumber" maxlength="20" placeholder="VD: 0901234567" required>
+          <input class="form-input" type="tel" id="reg-zalo-vi" name="zaloNumber" autocomplete="tel" maxlength="20" placeholder="VD: 0901234567" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-email-vi">Email (không bắt buộc)</label>
-          <input class="form-input" type="email" id="reg-email-vi" name="email" maxlength="100">
+          <input class="form-input" type="email" id="reg-email-vi" name="email" autocomplete="email" maxlength="100">
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-language-vi">Ngôn ngữ ưa thích</label>
-          <select class="form-input" id="reg-language-vi" name="preferredLanguage" required>
+          <select class="form-input" id="reg-language-vi" name="preferredLanguage" autocomplete="off" required>
             <option value="vi" selected>Tiếng Việt</option>
             <option value="en">English</option>
           </select>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-about-vi">Đôi điều về bản thân bạn, và điều bạn hy vọng tìm kiếm</label>
-          <textarea class="form-textarea" id="reg-about-vi" name="aboutText" maxlength="1500" required></textarea>
+          <textarea class="form-textarea" id="reg-about-vi" name="aboutText" autocomplete="off" maxlength="1500" required></textarea>
           <p class="form-note" style="text-align:right; margin:0;"><span id="reg-about-count-vi">0</span>/1500</p>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-source-vi">Bạn biết đến chúng tôi qua đâu?</label>
-          <select class="form-input" id="reg-source-vi" name="source">
+          <select class="form-input" id="reg-source-vi" name="source" autocomplete="off">
             <option value="facebook_group">Nhóm Facebook</option>
             <option value="friend">Bạn bè giới thiệu</option>
             <option value="search">Tìm kiếm</option>

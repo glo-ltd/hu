@@ -338,11 +338,11 @@
         </p>
         <div class="form-field">
           <label class="form-label" for="wl-name">Full name</label>
-          <input class="form-input" type="text" id="wl-name" name="name" maxlength="100" required>
+          <input class="form-input" type="text" id="wl-name" name="name" autocomplete="name" maxlength="100" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="wl-contact">Zalo number or email</label>
-          <input class="form-input" type="text" id="wl-contact" name="contact" maxlength="100" required>
+          <input class="form-input" type="text" id="wl-contact" name="contact" autocomplete="tel" maxlength="100" required>
         </div>
         <div class="form-field" style="flex-direction: row; align-items: flex-start; gap: 10px;">
           <input type="checkbox" id="wl-consent" name="consentNotify" required style="margin-top: 4px;">
@@ -365,11 +365,11 @@
         </p>
         <div class="form-field">
           <label class="form-label" for="reg-name">Full name</label>
-          <input class="form-input" type="text" id="reg-name" name="fullName" maxlength="100" required>
+          <input class="form-input" type="text" id="reg-name" name="fullName" autocomplete="name" maxlength="100" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-dob">Date of birth</label>
-          <input class="form-input" type="date" id="reg-dob" name="dateOfBirth" required>
+          <input class="form-input" type="date" id="reg-dob" name="dateOfBirth" autocomplete="bday" required>
         </div>
         <div class="form-field" style="flex-direction: row; align-items: flex-start; gap: 10px;">
           <input type="checkbox" id="reg-age" name="ageDeclared" required style="margin-top: 4px;">
@@ -377,7 +377,7 @@
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-province">City / Province</label>
-          <select class="form-input" id="reg-province" name="province" required aria-describedby="reg-province-hint">
+          <select class="form-input" id="reg-province" name="province" autocomplete="address-level1" required aria-describedby="reg-province-hint">
             <option value="" disabled selected>Select...</option>
             <option value="An Giang">An Giang</option>
             <option value="Bắc Ninh">Bắc Ninh</option>
@@ -419,27 +419,27 @@
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-zalo">Zalo number</label>
-          <input class="form-input" type="tel" id="reg-zalo" name="zaloNumber" maxlength="20" placeholder="e.g. 0901234567" required>
+          <input class="form-input" type="tel" id="reg-zalo" name="zaloNumber" autocomplete="tel" maxlength="20" placeholder="e.g. 0901234567" required>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-email">Email (optional)</label>
-          <input class="form-input" type="email" id="reg-email" name="email" maxlength="100">
+          <input class="form-input" type="email" id="reg-email" name="email" autocomplete="email" maxlength="100">
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-language">Preferred language</label>
-          <select class="form-input" id="reg-language" name="preferredLanguage" required>
+          <select class="form-input" id="reg-language" name="preferredLanguage" autocomplete="off" required>
             <option value="en" selected>English</option>
             <option value="vi">Tiếng Việt</option>
           </select>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-about">About you, and what you hope for</label>
-          <textarea class="form-textarea" id="reg-about" name="aboutText" maxlength="1500" required></textarea>
+          <textarea class="form-textarea" id="reg-about" name="aboutText" autocomplete="off" maxlength="1500" required></textarea>
           <p class="form-note" style="text-align:right; margin:0;"><span id="reg-about-count">0</span>/1500</p>
         </div>
         <div class="form-field">
           <label class="form-label" for="reg-source">How did you hear about us?</label>
-          <select class="form-input" id="reg-source" name="source">
+          <select class="form-input" id="reg-source" name="source" autocomplete="off">
             <option value="facebook_group">Facebook group</option>
             <option value="friend">Friend</option>
             <option value="search">Search</option>
